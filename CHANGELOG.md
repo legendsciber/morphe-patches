@@ -1,3 +1,9 @@
+## [1.61.0](https://github.com/legendsciber/morphe-patches/compare/v1.60.0...v1.61.0) (2026-12-21)
+
+### ✨ New Features
+
+* **stickwarlegacy:** add Free IAP patch ([d1456a9](https://github.com/legendsciber/morphe-patches/commit/d1456a952acf5efa211f3b145db22c552375c3a0))
+
 ## [1.60.0](https://github.com/legendsciber/morphe-patches/compare/v1.59.1...v1.60.0) (2026-12-20)
 
 ### ✨ New Features
