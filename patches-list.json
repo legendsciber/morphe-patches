@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.61.0",
+  "version": "1.61.1",
   "patches": [
     {
       "name": "Age Of War 2 Remove Ads",
@@ -775,7 +775,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "3.72.0",
+              "version": "3.73.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -801,7 +801,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "3.72.0",
+              "version": "3.73.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -829,7 +829,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "3.72.0",
+              "version": "3.73.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
