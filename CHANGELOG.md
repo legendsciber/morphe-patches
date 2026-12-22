@@ -1,3 +1,9 @@
+## [1.63.0](https://github.com/legendsciber/morphe-patches/compare/v1.62.0...v1.63.0) (2026-12-22)
+
+### ✨ New Features
+
+* **subwaysurf:** support 3.73.1 ([b467151](https://github.com/legendsciber/morphe-patches/commit/b46715112ba4bcc6f795b1f7117c26acf73f348b))
+
 ## [1.62.0](https://github.com/legendsciber/morphe-patches/compare/v1.61.1...v1.62.0) (2026-12-22)
 
 ### ✨ New Features
